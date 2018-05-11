@@ -2,10 +2,13 @@
 
 ## Step by Step
 * Open HyperDEX dapp
+
 [Imgur](https://i.imgur.com/DT8Oddz.png)
 
 * Click the + Sign
-![]( [Imgur](https://i.imgur.com/wT3m2AZ.png))
+
+[Imgur](https://i.imgur.com/wT3m2AZ.png))
 
 * Select Create New Portolio
+
 [Imgur](https://i.imgur.com/jAbFk7d.png)
